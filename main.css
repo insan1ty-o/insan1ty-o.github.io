@@ -1,0 +1,29 @@
+body {
+    margin: 0vh;
+    background-image: url(resources/Spring_Deep_Sea_Bunnies_-_Created_by_chromechrome.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.text-border {
+    font-size: 3vh;
+    -webkit-text-stroke: 0.05vw black;
+}
+#nametag{
+    display:flex;
+    flex-direction: column;
+    align-items: center;   
+}
+#pfp {
+    background-image: url("resources/gato.jpg");
+    background-size: 10vh;
+    border-radius: 1.5vh;
+    height: 10vh;
+    width: 10vh;
+}
+
+#title, #desc{
+    margin-top: 0.1vh;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:white;
+
+}
