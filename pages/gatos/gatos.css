@@ -1,0 +1,8 @@
+body {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    background-image: url(../../resources/gato.jpg);
+    background-repeat: no-repeat;
+    background-size: 190vh 60vw;
+}

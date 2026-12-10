@@ -1,0 +1,42 @@
+body {
+    background-image: url("../../resources/pattern.png");
+}
+
+h1, h2, h3, h4, h5, h6, p, a {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:white;
+}
+
+#pagebar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    font-size: 3.5vh;
+    background-color: darkcyan;
+    margin-bottom: 1.5vh;
+    border-bottom: 0.5vh solid black;
+    border-radius: 1vh;
+}
+
+.button {
+    border: 0.3vh solid black;
+    font-size: 3vh;
+    border-radius: 0.8vh;
+    margin-bottom: 0.4vh;
+    cursor: grab;
+}
+
+p {
+    font-size: 3vh;
+    margin-left: 1vh;
+    margin-right: 1vh;
+}
+
+.text-border {
+    font-size: 3vh;
+    -webkit-text-stroke: 0.05vw black;
+}
+
+#sendback {
+    cursor:grab;
+}

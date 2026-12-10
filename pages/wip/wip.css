@@ -1,21 +1,12 @@
 body {
     display: flex;
+    margin-top: 32vh;
     flex-direction: column;
     align-items: center;
     background-color: black;
 }
 
-h2 {
-    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    color:white;
-}
-
-#clickable {
-    cursor:grab;
-}
-
 #contents {
-    background-image: url(../../resources/dogthatmightbeannoying.gif);
     background-repeat: no-repeat;
-    height: 10w;
+    height: 10vh;
 }

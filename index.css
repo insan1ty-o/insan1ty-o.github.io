@@ -1,9 +1,14 @@
 body {
-    margin: 0vh;
+    margin: 0.15vh;
     background-image: url(resources/pattern.png);
     background-color: rgb(61, 61, 61);
-    
 }
+
+p {
+    margin-top: 0px;
+    margin-bottom: 1px;
+}
+
 .text-border {
     font-size: 3vh;
     -webkit-text-stroke: 0.05vw black;
