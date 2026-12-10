@@ -1,8 +1,8 @@
 body {
     margin: 0vh;
-    background-image: url(resources/Spring_Deep_Sea_Bunnies_-_Created_by_chromechrome.png);
-    background-repeat: no-repeat;
-    background-size: cover;
+    background-image: url(resources/pattern.png);
+    background-color: rgb(61, 61, 61);
+    
 }
 .text-border {
     font-size: 3vh;
