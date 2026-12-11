@@ -1,35 +1,44 @@
 body {
-    background-image: url("../../resources/pattern.png");
+    margin: 0vh;
+    background-color: rgb(88, 34, 142);
 }
 
 h1, h2, h3, h4, h5, h6, p, a {
-    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-family: "Nunito", sans-serif;
     color:white;
+}
+
+
+.nunito {
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
 }
 
 #pagebar {
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
+    justify-content: space-evenly;
     font-size: 3.5vh;
-    background-color: darkcyan;
     margin-bottom: 1.5vh;
-    border-bottom: 0.5vh solid black;
-    border-radius: 1vh;
 }
 
 .button {
     border: 0.3vh solid black;
+    background-color: midnightblue;
     font-size: 3vh;
+    padding-top: 1vh;
+    padding-bottom: 1vh;
+    padding-left: 0.5vh;
+    padding-right: 0.5vh;
     border-radius: 0.8vh;
     margin-bottom: 0.4vh;
     cursor: grab;
 }
 
-p {
-    font-size: 3vh;
-    margin-left: 1vh;
-    margin-right: 1vh;
+.clickable {
+    cursor:grab
 }
 
 .text-border {
