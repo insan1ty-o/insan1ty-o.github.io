@@ -17,6 +17,36 @@ p, h2 {
     flex-direction: row;
 }
 
+#pagecontents {
+    display: flex;
+    flex-direction: row;
+}
+
+#rightct, #leftct, #midct {
+    display:flex;
+    flex-direction: column;
+    height: 20vh;
+    width: 10vw;
+}
+
+#photocont {
+    display: flex;
+    flex-direction: row;
+}
+
+#l-arrow {
+    background: url("temp");
+}
+
+#photo {
+    background-image: url("temp");
+    
+}
+
+#r-arrow {
+    background-image: url("temp");
+}
+
 #youtube {
     background: url(/resources/youtube.png) no-repeat;
     background-position: center;

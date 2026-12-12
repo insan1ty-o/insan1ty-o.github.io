@@ -34,16 +34,20 @@ h1, h2, h3, h4, h5, h6, p, a {
     padding-right: 0.5vh;
     border-radius: 0.8vh;
     margin-bottom: 0.4vh;
-    cursor: grab;
+}
+.button:hover {
+    background-color: blue;
+    cursor:grab;
 }
 
 .clickable {
-    cursor:grab
+    cursor:grab;
 }
 
 .text-border {
     font-size: 3vh;
-    -webkit-text-stroke: 0.05vw black;
+    -webkit-text-stroke: 0.05vw
+black;
 }
 
 #sendback {
