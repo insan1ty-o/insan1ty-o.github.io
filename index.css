@@ -25,30 +25,55 @@ p, h2 {
 #rightct, #leftct, #midct {
     display:flex;
     flex-direction: column;
-    height: 20vh;
-    width: 10vw;
+    height: 50vh;
+    width: 40vw;
 }
 
 #photocont {
     display: flex;
     flex-direction: row;
+    align-items: center;
 }
 
 #l-arrow {
-    background: url("temp");
+    background: url("resources/index/l-arrow.png") no-repeat;
+    background-position: center;
+    background-size: contain;
+    height: 10vh;
+    width: 5vw;
 }
 
 #photo {
-    background-image: url("temp");
-    
+    background: url("resources/index/votv-photos/p1.jpg") no-repeat;
+    background-position: center;
+    background-size: contain;
+    margin: 0px;
+    height: 35vh;
+    width: 20vw;
 }
 
 #r-arrow {
-    background-image: url("temp");
+    background: url("resources/index/r-arrow.png") no-repeat;
+    background-position: center;
+    background-size: contain;
+    height: 10vh;
+    width: 5vw;
+}
+
+#r-arrow:hover, #l-arrow:hover {
+    cursor:grab;
+}
+
+
+#votvheading {
+    display: flex;
+    justify-self: center;
+    align-self: center;
+    font-size: 2vh;
 }
 
 #youtube {
-    background: url(/resources/youtube.png) no-repeat;
+    background: url(/resources/index/youtube.png) no-repeat;
     background-position: center;
     background-size: contain;
     height: 5vh;
@@ -57,11 +82,11 @@ p, h2 {
 }
 
 #steam {
-    background: url(/resources/steam.png) no-repeat;
+    background: url(/resources/index/steam.png) no-repeat;
     background-position: center;
     background-size: contain;
-    height: 5vh;
-    width: 3vw;
+    height: 4.9vh;
+    width: 2.7vw;
     margin-left: 1vw;
 }
 
@@ -87,6 +112,7 @@ p, h2 {
 
 #pfp {
     background-image: url("resources/gato.jpg");
+    border: 0.3vh solid black;
     background-size: 10vh;
     border-radius: 1.5vh;
     height: 10vh;
