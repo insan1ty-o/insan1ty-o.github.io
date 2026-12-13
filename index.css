@@ -12,99 +12,6 @@ p, h2 {
     margin-bottom: 1px;
 }
 
-.socials {
-    display:flex;
-    flex-direction: row;
-}
-
-#pagecontents {
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-}
-
-#temp {
-    background: url(resources/index/filler.png) no-repeat center;
-    background-size: contain;
-    height: 30vh;
-    width: 20vw;
-
-}
-
-#biobox {
-    padding: 1vh;
-    font-size: 2vh;
-    font-weight: bold;
-    border: 0.3vh solid black;
-    border-radius: 1vh;
-    background: linear-gradient(to right, rgb(88, 34, 142), rgb(158, 158, 0));
-}
-
-#rightct, #leftct, #midct {
-    display:flex;
-    margin: 0px;
-    align-items: center;
-    flex-direction: column;
-    height: 50vh;
-    width: 30vw;
-}
-
-#photocont {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-}
-
-#l-arrow {
-    background: url("resources/index/l-arrow.png") center no-repeat;
-    margin: 0px;
-    background-size: contain;
-    height: 10vh;
-    width: 5vw;
-}
-
-#photo {
-    background: url("resources/index/votv-photos/p1.jpg") center no-repeat;
-    background-size: cover;
-    margin: 0px;
-    height: 30vh;
-    width: 30vw;
-}
-
-#r-arrow {
-    background: url("resources/index/r-arrow.png") center no-repeat;
-    background-size: contain;
-    height: 10vh;
-    width: 5vw;
-}
-
-#r-arrow:hover, #l-arrow:hover {
-    cursor:grab;
-}
-
-
-#votvheading {
-    position: absolute;
-    text-align: center;
-    width: 40%;
-    font-size: 3vh;
-}
-
-#youtube {
-    background: url(resources/index/youtube.png) center no-repeat;
-    background-size: contain;
-    height: 5vh;
-    width: 3vw;
-    
-}
-
-#steam {
-    background: url(resources/index/steam.png) center no-repeat;
-    background-size: contain;
-    height: 4.9vh;
-    width: 2.7vw;
-}
-
 #corner-l {
     margin-left: 1vw;
     margin-top: 1vh;
@@ -119,11 +26,13 @@ p, h2 {
     margin-top: 1vh;
 }
 
-#nametag{
-    display:flex;
-    flex-direction: column;
-    align-items: center;   
+#pagecontents {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
 }
+
+/*top of page*/
 
 #pfp {
     background-image: url("resources/gato.jpg");
@@ -134,11 +43,120 @@ p, h2 {
     width: 10vh;
 }
 
+#nametag{
+    display:flex;
+    flex-direction: column;
+    align-items: center;   
+}
+
 #title, #desc{
     font-weight: bold;
     margin-top: 0.1vh;
     font-size: 2.5vh;
     font-family: "Nunito", sans-serif;
     color:white;
-
 }
+
+.socials {
+    display:flex;
+    flex-direction: row;
+}
+
+#youtube {
+    background: center no-repeat;
+    background-size: cover;
+    height: 6vh;
+    width: 3vw;
+}
+
+#steam {
+    background: center no-repeat;
+    background-size: cover;
+    height: 6vh;
+    width: 3vw;
+}
+
+#rightct, #leftct, #midct {
+    display:flex;
+    margin: 0px;
+    align-items: center;
+    flex-direction: column;
+    height: 50vh;
+    width: 30vw;
+}
+
+/***********/
+
+/*middle container*/
+
+#temp {
+    background:no-repeat center;
+    image-orientation: flip;
+    height: 22vh;
+    width: 20vw;
+    box-shadow: 0vh 0.5vh 0.5vh rgba(0,0,0,0.6);
+}
+
+/********************/
+
+/*left container*/
+
+#biobox {
+    padding: 1vh;
+    font-size: 2vh;
+    font-weight: bold;
+    border: 0.3vh solid black;
+    border-radius: 1vh;
+    background: linear-gradient(to right, rgb(88, 34, 142), rgb(158, 158, 0));
+    box-shadow: 0.5vh 0.5vh 0.5vh rgba(0,0,0,0.6);
+}
+
+/*********/
+
+
+/*right container*/
+
+#photocont {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+#l-arrow {
+    background: center no-repeat;
+    margin: 0px;
+    background-size: contain;
+    height: 10vh;
+    width: 5vw;
+}
+
+#photo {
+    background: center no-repeat;
+    background-size: contain;
+    box-shadow: 0.5vh 0.5vh rgba(0,0,0,0.6);
+    border: 0.5vh solid white;
+    margin: 0px;
+    min-width: 50%;
+    height: 25vh;
+}
+
+#r-arrow {
+    background: center no-repeat;
+    background-size: contain;
+    height: 10vh;
+    width: 5vw;
+}
+
+#r-arrow:hover, #l-arrow:hover {
+    cursor:grab;
+}
+
+
+#votvheading {
+    position: absolute;
+    text-align: center;
+    width: 27%;
+    font-size: 3vh;
+}
+
+/***********/

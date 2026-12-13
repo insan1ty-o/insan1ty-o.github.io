@@ -2,9 +2,9 @@ let sitelist=["https://www.youtube.com/@Insan1tyYT","https://steamcommunity.com/
 let photoind = 0;
 function sendtosite(button) {
     if (button == "youtube") {
-        window.open(sitelist[0], "_blank")
+        window.open(sitelist[0], "_blank");
     } else if (button == "steam") {
-        window.open(sitelist[1], "_blank")
+        window.open(sitelist[1], "_blank");
     }
 }
 
@@ -14,23 +14,23 @@ function photoswitch(button) {
     if (button == 'back') {
         if (photoind == 0) {
             photoind = picfolder.length-1;
-            let newphoto = `${picfolder[photoind]}.jpg`
-            photo.style.background = `url("resources/index/votv-photos/${newphoto}") center no-repeat`;
+            let newphoto = `${picfolder[photoind]}.jpg`;
+            photo.src = `resources/index/votv-photos/${newphoto}`;
             
         } else { 
             photoind -= 1;
-            let newphoto = `${picfolder[photoind]}.jpg`
-            photo.style.background = `url("resources/index/votv-photos/${newphoto}") center no-repeat`;
+            let newphoto = `${picfolder[photoind]}.jpg`;
+            photo.src = `resources/index/votv-photos/${newphoto}`;
         }
     } else if (button == 'next') {
         if (photoind == picfolder.length-1) {
             photoind = 0;
-            let newphoto = `${picfolder[photoind]}.jpg`
-            photo.style.background = `url('resources/index/votv-photos/${newphoto}') center no-repeat`;
+            let newphoto = `${picfolder[photoind]}.jpg`;
+            photo.src = `resources/index/votv-photos/${newphoto}`;
         } else { 
             photoind += 1;
-            let newphoto = `${picfolder[photoind]}.jpg`
-            photo.style.background = `url("resources/index/votv-photos/${newphoto}") center no-repeat`;
+            let newphoto = `${picfolder[photoind]}.jpg`;
+            photo.src = `resources/index/votv-photos/${newphoto}`;
 
         }     
     }
