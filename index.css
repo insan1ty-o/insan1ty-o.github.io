@@ -20,13 +20,33 @@ p, h2 {
 #pagecontents {
     display: flex;
     flex-direction: row;
+    justify-content: center;
+}
+
+#temp {
+    background: url(resources/index/filler.png) no-repeat center;
+    background-size: contain;
+    height: 30vh;
+    width: 20vw;
+
+}
+
+#biobox {
+    padding: 1vh;
+    font-size: 2vh;
+    font-weight: bold;
+    border: 0.3vh solid black;
+    border-radius: 1vh;
+    background: linear-gradient(to right, rgb(88, 34, 142), rgb(158, 158, 0));
 }
 
 #rightct, #leftct, #midct {
     display:flex;
+    margin: 0px;
+    align-items: center;
     flex-direction: column;
     height: 50vh;
-    width: 40vw;
+    width: 30vw;
 }
 
 #photocont {
@@ -36,25 +56,23 @@ p, h2 {
 }
 
 #l-arrow {
-    background: url("resources/index/l-arrow.png") no-repeat;
-    background-position: center;
+    background: url("resources/index/l-arrow.png") center no-repeat;
+    margin: 0px;
     background-size: contain;
     height: 10vh;
     width: 5vw;
 }
 
 #photo {
-    background: url("resources/index/votv-photos/p1.jpg") no-repeat;
-    background-position: center;
-    background-size: auto;
+    background: url("resources/index/votv-photos/p1.jpg") center no-repeat;
+    background-size: cover;
     margin: 0px;
-    height: 35vh;
-    width: 20vw;
+    height: 30vh;
+    width: 30vw;
 }
 
 #r-arrow {
-    background: url("resources/index/r-arrow.png") no-repeat;
-    background-position: center;
+    background: url("resources/index/r-arrow.png") center no-repeat;
     background-size: contain;
     height: 10vh;
     width: 5vw;
@@ -66,26 +84,23 @@ p, h2 {
 
 
 #votvheading {
-    display: flex;
-    margin: 0px;
-    justify-self: center;
-    align-self: center;
-    font-size: 2vh;
+    position: absolute;
+    text-align: center;
+    width: 40%;
+    font-size: 3vh;
 }
 
 #youtube {
-    background: url(resources/index/youtube.png) no-repeat;
-    background-position: center center;
-    background-size: cover;
+    background: url(resources/index/youtube.png) center no-repeat;
+    background-size: contain;
     height: 5vh;
     width: 3vw;
     
 }
 
 #steam {
-    background: url(resources/index/steam.png) no-repeat;
-    background-position: center center;
-    background-size: cover;
+    background: url(resources/index/steam.png) center no-repeat;
+    background-size: contain;
     height: 4.9vh;
     width: 2.7vw;
 }
@@ -120,7 +135,9 @@ p, h2 {
 }
 
 #title, #desc{
+    font-weight: bold;
     margin-top: 0.1vh;
+    font-size: 2.5vh;
     font-family: "Nunito", sans-serif;
     color:white;
 
