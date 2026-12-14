@@ -153,6 +153,7 @@ p, h2 {
 
 #r-arrow:hover, #l-arrow:hover {
     cursor:grab;
+    filter: brightness(150%)
 }
 
 
