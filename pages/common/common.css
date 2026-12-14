@@ -1,8 +1,8 @@
 body {
-    margin: 0vh;
-    height: 99%;
-    width: 99%;
+    margin: 0 auto;
     background-color: rgb(88, 34, 142);
+    background-size: 100vh;
+    overflow: hidden;
 }
 
 h1, h2, h3, h4, h5, h6, p, a {

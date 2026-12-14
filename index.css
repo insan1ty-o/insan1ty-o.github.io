@@ -1,7 +1,7 @@
 #background {
-    margin: 0px;
     background: url(/resources/pagebg.png) no-repeat left top fixed;
-    background-size: cover;
+    background-clip: padding-box;
+
 }
 
 p, h2 {
@@ -57,18 +57,19 @@ p, h2 {
 .socials {
     display:flex;
     flex-direction: row;
+    max-width: 100%;
 }
 
 #youtube {
     background: center no-repeat;
-    background-size: cover;
+    background-size: contain;
     height: 6vh;
     width: 3vw;
 }
 
 #steam {
     background: center no-repeat;
-    background-size: cover;
+    background-size: contain;
     height: 6vh;
     width: 3vw;
 }
@@ -116,6 +117,7 @@ p, h2 {
 #photocont {
     display: flex;
     flex-direction: row;
+    margin-left: 10vh;
     align-items: center;
 }
 
