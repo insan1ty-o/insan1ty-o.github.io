@@ -1,5 +1,7 @@
 body {
     margin: 0vh;
+    height: 99%;
+    width: 99%;
     background-color: rgb(88, 34, 142);
 }
 
