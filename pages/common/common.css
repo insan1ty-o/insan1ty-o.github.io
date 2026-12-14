@@ -1,8 +1,9 @@
 body {
     margin: 0 auto;
     background-color: rgb(88, 34, 142);
-    background-size: 100vh;
-    overflow: hidden;
+    background: url(/resources/pagebg.png) no-repeat left top fixed;
+    background-size: cover;
+
 }
 
 h1, h2, h3, h4, h5, h6, p, a {
