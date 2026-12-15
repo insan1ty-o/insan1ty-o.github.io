@@ -3,13 +3,35 @@
 <header>
     <title>the screenies</title>
     <link rel="stylesheet" href="../common/common.css">
-    <link rel="icon" href="/resources/index/pgicon1.png">
     <link rel="stylesheet" href="screenshots.css">
+    <link rel="icon" href="../../resources/index/pgicon1.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
     <meta name="viewport" content="user-scalable=no, initial-scale=1, maximum-scale=1, minimum-scale=1"/>
 </header>
 <body>
-    hi
+    <script src="../common/common.js"></script>
+    <script src="screenshots.js"></script>
+    <div id="pagebar">
+            <div class="button" id="corner-l" onclick="sendto('screenshots')">
+                <p class="label">screenshots</p>
+            </div>
+            <div class="button" id="mid" onclick="sendto('main')">
+                <p class="label">home</p>
+            </div>
+            <div class="button" id="corner-r" onclick="sendto('wip')">
+                <p class="label">gatos</p>
+            </div>
+    </div>
+    <div id="votvcont">
+        <div id="votvcontent">
+                <div id="photocont">
+                    <img src="../../resources/screenshots/l-arrow.png" onclick="photoswitch('back')" id="l-arrow"></img>
+                    <img src="../../resources/screenshots/votv-photos/p1.jpg" id="photo"></img>
+                    <img src="../../resources/screenshots/r-arrow.png" onclick="photoswitch('next')" id="r-arrow"></img>
+                </div>
+            <h2 class="text-border"id="votvheading">voices of the void findings</h2>
+        </div>
+    </div>
 </body>

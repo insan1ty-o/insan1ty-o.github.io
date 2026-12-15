@@ -3,20 +3,6 @@ p, h2 {
     margin-bottom: 1px;
 }
 
-#corner-l {
-    margin-left: 1vw;
-    margin-top: 1vh;
-}
-
-#corner-r {
-    margin-right: 1vw;
-    margin-top: 1vh;
-}
-
-#mid {
-    margin-top: 1vh;
-}
-
 #pagecontents {
     display: flex;
     flex-direction: row;

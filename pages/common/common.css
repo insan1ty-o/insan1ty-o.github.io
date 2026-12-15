@@ -27,14 +27,26 @@ h1, h2, h3, h4, h5, h6, p, a {
     margin-bottom: 1.5vh;
 }
 
+#corner-l {
+    margin-left: 1vw;
+    margin-top: 1vh;
+}
+
+#corner-r {
+    margin-right: 1vw;
+    margin-top: 1vh;
+}
+
+#mid {
+    margin-top: 1vh;
+}
+
 .button {
     border: 0.3vh solid black;
     background-color: midnightblue;
+    padding:1vh 0.5vh 1vh 0.5vh;
     font-size: 3vh;
-    padding-top: 1vh;
-    padding-bottom: 1vh;
-    padding-left: 0.5vh;
-    padding-right: 0.5vh;
+    max-height: 6vh;
     border-radius: 0.8vh;
     margin-bottom: 0.4vh;
 }
@@ -49,8 +61,4 @@ h1, h2, h3, h4, h5, h6, p, a {
 
 .text-border {
     -webkit-text-stroke: 0.07vh black;
-}
-
-#sendback {
-    cursor:grab;
 }
