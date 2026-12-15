@@ -4,8 +4,6 @@ function photoswitch(button) {
     const photo = document.getElementById("photo");
     const heading = document.getElementById("votvheading");   
     if (button == 'back') {
-        let rotatevar = Math.floor(Math.random() * 2)
-        console.log(rotatevar)
         if (photoind == 0) {
             photoind = picfolder.length-1;
             let newphoto = `${picfolder[photoind]}.jpg`;
@@ -16,18 +14,7 @@ function photoswitch(button) {
             let newphoto = `${picfolder[photoind]}.jpg`;
             photo.src = `../../resources/screenshots/votv-photos/${newphoto}`;
         }
-        if (rotatevar == 0) {
-            photo.style.rotate = "7deg"
-            heading.style.marginTop = "0vh"
-            heading.style.rotate = "7deg"
-        } else {
-            photo.style.rotate = "-7deg"
-            heading.style.rotate = "-7deg"
-            heading.style.marginTop = "1vh"    
-        }
     } else if (button == 'next') {
-        let rotatevar = Math.floor(Math.random() * 2)
-        console.log(rotatevar)
         if (photoind == picfolder.length-1) {
             photoind = 0;
             let newphoto = `${picfolder[photoind]}.jpg`;
@@ -37,14 +24,5 @@ function photoswitch(button) {
             let newphoto = `${picfolder[photoind]}.jpg`;
             photo.src = `../../resources/screenshots/votv-photos/${newphoto}`;
         }     
-        if (rotatevar == 0) {
-            photo.style.rotate = "7deg"
-            heading.style.marginTop = "0vh"
-            heading.style.rotate = "7deg"
-        } else {
-            photo.style.rotate = "-7deg"
-            heading.style.rotate = "-7deg"
-            heading.style.marginTop = "1vh"
-        }
     }
 }

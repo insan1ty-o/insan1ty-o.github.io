@@ -1,6 +1,8 @@
 /*right container*/
 
 #photocont {
+    margin-top: 3vh;
+    margin-left: 50%;
     position: relative;
     display: flex;
     flex-direction: row;
@@ -48,8 +50,9 @@
 
 
 #votvheading {
-    position: relative;
-    text-align: center;
+    text-align: right;
+    margin-left: 50%;
+    min-width: 35%;
     max-width: 50%;
     rotate:7deg;
     word-wrap: break-word;
