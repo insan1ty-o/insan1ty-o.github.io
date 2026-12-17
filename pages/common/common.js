@@ -1,7 +1,7 @@
 // im peeved
 function sendto(pagename) {
-    if (pagename == "main") {
-        document.location.href = "../../index.html";
+    if (pagename == "home") {
+        document.location.href = "../../home.html";
     }
     if (pagename == "gatos") {
         document.location.href = "../gatos/gatos.html"
