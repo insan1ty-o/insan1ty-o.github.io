@@ -25,6 +25,7 @@ p, h2 {
 }
 
 #pagebar {
+    position: sticky;
     display: flex;
     flex-direction: row;
     justify-content: space-evenly;

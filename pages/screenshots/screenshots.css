@@ -2,7 +2,6 @@
 
 #photocont {
     margin-top: 3vh;
-    margin-left: 50%;
     position: relative;
     display: flex;
     flex-direction: row;
@@ -26,12 +25,11 @@
 
 #photo {
     background: center no-repeat;
-    rotate: 7deg;
     background-size: cover;
     box-shadow: 0.5vh 0.5vh rgba(0,0,0,0.6);
     border: 0.5vh solid white;
     min-height: 15vh;
-    max-height: 22vh;
+    max-height: 25vh;
 }
 
 #r-arrow {
@@ -50,11 +48,10 @@
 
 
 #votvheading {
-    text-align: right;
-    margin-left: 50%;
     min-width: 35%;
     max-width: 50%;
-    rotate:7deg;
+    margin-top: 1vh;
+    text-align: center;
     word-wrap: break-word;
     font-size: 3vh;
 }

@@ -1,8 +1,50 @@
-body {
-    display:flex;
+#photocont {
+    margin-top: 8%;
+        min-height: 35vh;
+    max-height: 50vh;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+#catcontent {
+    display: flex;
     flex-direction: column;
     align-items: center;
-    background-image: url(../../resources/gato.jpg);
-    background-repeat: no-repeat;
-    background-size: 190vh 60vw;
 }
+
+#l-arrow {
+    position: relative;
+    background: center no-repeat;
+    margin: 1.5vw;
+    background-size: cover;
+    height: 10vh;
+    min-width: 3vw;
+    max-width: 7vw;
+}
+
+#photo {
+    background: center no-repeat;
+    background-size: cover;
+    box-shadow: 0.5vh 0.5vh rgba(0,0,0,0.6);
+    border: 0.5vh solid white;
+    min-height: 35vh;
+    max-height: 40vh;
+}
+
+#r-arrow {
+    position: relative;
+    background: center no-repeat;
+    background-size: cover;
+    height: 10vh;
+    margin: 1.5vw;
+    min-width: 3vw;
+    max-width: 7vw;
+}
+
+#r-arrow:hover, #l-arrow:hover {
+    cursor:grab;
+    filter: brightness(150%)
+}
+/***********/

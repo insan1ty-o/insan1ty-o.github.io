@@ -11,6 +11,25 @@
 </header>
 <body>
     <script src="../common/common.js"></script>
-    <h2 class="text-border" id="center">lowkey gonna leave this empty till i finish the main page</h2>
-    <h1 id="sendback" onclick="sendtomain()">return</h2>
+    <script src="gatos.js"></script>
+    <div id="pagebar">
+            <div class="button" id="corner-l" onclick="sendto('screenshots')">
+                <p class="label">screenshots</p>
+            </div>
+            <div class="button" id="mid" onclick="sendto('main')">
+                <p class="label">home</p>
+            </div>
+            <div class="button" id="corner-r" onclick="sendto('gatos')">
+                <p class="label">gatos</p>
+            </div>
+    </div>
+        <div id="catcont">
+            <div id="catcontent">
+                    <div id="photocont">
+                        <img src="../../resources/screenshots/l-arrow.png" onclick="photoswitch('back')" id="l-arrow"></img>
+                        <img src="../../resources/gatos/p1.jpg" id="photo"></img>
+                        <img src="../../resources/screenshots/r-arrow.png" onclick="photoswitch('next')" id="r-arrow"></img>
+                    </div>
+            </div>
+        </div>
 </body>
