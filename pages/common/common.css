@@ -63,6 +63,7 @@ p, h2 {
 
 .clickable {
     cursor:grab;
+    filter:brightness(150%)
 }
 
 .text-border {
